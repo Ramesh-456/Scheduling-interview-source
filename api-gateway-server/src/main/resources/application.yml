@@ -1,0 +1,6 @@
+#to be used by config server
+spring:
+    application:
+        name: si-gateway
+    config: 
+        import: optional:configserver:http://localhost:8888
